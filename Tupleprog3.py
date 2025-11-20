@@ -1,0 +1,7 @@
+my_tuple = (10, 20, 30, 40, 50, 60, 70, 80)
+print("Original tuple", my_tuple)
+print("Slice 1 to 4: ", my_tuple[1:4])
+print("Slice start to 3 : ", my_tuple[:3])
+print("Slice from 2 to end: ", my_tuple[2:])
+print("Slice with step 2: ", my_tuple[0:7:2])
+print("Reversed Tuple", my_tuple[::-1])
